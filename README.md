@@ -17,7 +17,7 @@
 
 **Answer what you want.** Questions arrive in your inbox. You choose which ones to answer and publish on your profile, and which ones to leave or delete. Published answers show on your profile and in the home feed.
 
-**Follows stay private.** Nobody can see who follows you, including you. Follow counts are public, the list of names is not.
+**Follows:** follow counts are visible on your profile, but the lists of names are not public.
 
 <p align="center">
   <img src="screenshot-profile.png" width="260" alt="QOOLI profile page with the anonymous question box">
@@ -56,7 +56,7 @@ QOOLI runs in the browser at [qooli.app](https://qooli.app) and as an Android AP
 
 **جاوب على اللي تحبه.** الأسئلة بتوصلك في صندوق الرسائل، وانت تختار تجاوب على إيه وتنشره على صفحتك، وتسيب إيه أو تمسحه. الإجابات المنشورة بتظهر على صفحتك وفي الصفحة الرئيسية.
 
-**المتابعات خاصة.** مفيش حد يقدر يشوف مين بيتابعك، ولا انت نفسك. عدد المتابعين ظاهر، لكن أسماءهم لأ.
+**المتابعات:** أعداد المتابعين ظاهرة على صفحتك، لكن قوائم الأسماء مش عامة.
 
 ## حاجات تانية في التطبيق
 
